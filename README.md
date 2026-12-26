@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Xero Global Search](https://xero.com)**  
-
-  Instant global accounting record search built into Xero enabling finance teams to look up invoices, bills, contacts, quotes, purchase orders, and bank transactions from anywhere in the ledger.
-
-
-
-- **[Glean](https://glean.com)**  
-
-  AI-powered enterprise work assistant and federated search platform indexing ERP, accounting, Google Drive, Slack, Jira, and SharePoint records while strictly honoring source-system user permissions.
-
-
-
-- **[Algolia](https://algolia.com)**  
-
-  Ultra-fast hosted NeuralSearch API combining typo-tolerant keyword matching and semantic vector search to power sub-50ms transaction, SKU, and invoice lookup inside FinTech apps.
-
-
-
-- **[Elastic Enterprise Search (Elastic Cloud)](https://elastic.co)**  
-
-  Cloud search and AI relevance platform built on Elasticsearch uniting hybrid BM25 + dense-vector retrieval, Workplace Search connectors, and real-time financial audit log search.
-
-
-
-- **[Guru](https://getguru.com)**  
-
-  AI enterprise search, intranet, and verified knowledge base platform connecting financial SOPs, accounting policies, and SaaS app records with instant browser-extension lookup.
-
-
-
-- **[Coveo](https://coveo.com)**  
-
-  Enterprise AI relevance and federated search platform delivering personalized, permission-trimmed search and generative answering across complex financial, CRM, and ERP repositories.
-
-
-
-- **[Sinequa](https://sinequa.com)**  
-
-  Enterprise neural search and RAG platform built for global financial institutions, combining deep NLP entity extraction with connectors across 200+ repositories and mainframes.
-
-
-
-- **[Lucidworks](https://lucidworks.com)**  
-
-  Enterprise search and AI discovery platform built on Apache Solr delivering hybrid semantic-lexical search, signal-based ranking, and large-scale financial document indexing.
-
-
-
-- **[Hebbia](https://hebbia.com)**  
-
-  AI-native financial research and multi-document analysis platform (Matrix) engineered for investment banks, private equity, and audit teams to query thousands of SEC filings, contracts, and data rooms simultaneously.
-
-
-
-- **[Notion AI Search & Q&A](https://notion.so)**  
-
-  Collaborative workspace search engine indexing internal financial playbooks, board memos, vendor contracts, and synced databases with natural-language Q&A.
+| Product | Description | Starting Pricing | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Xero Global Search](https://xero.com)** | Instant global accounting record search built into Xero enabling finance teams to look up invoices, bills, contacts, quotes, purchase orders, and bank transactions from anywhere in the ledger. | Starts at $13/month (Early/Starter US) or £16/month (Ignite UK) | 30-day free trial (full core access, no credit card required); no permanent free tier |
+| **[Glean](https://glean.com)** | AI-powered enterprise work assistant and federated search platform indexing ERP, accounting, Google Drive, Slack, Jira, and SharePoint records while strictly honoring source-system user permissions. | Est. $10–$75/user/month (annual commitment, typically 100-seat minimum) | No public free tier or self-serve free trial; custom PoC/demo via sales |
+| **[Algolia](https://algolia.com)** | Ultra-fast hosted NeuralSearch API combining typo-tolerant keyword matching and semantic vector search to power sub-50ms transaction, SKU, and invoice lookup inside FinTech apps. | $0/month base (Grow pay-as-you-go; ~$0.50/1k extra searches, ~$0.40/1k extra records) | Free forever (Build): 10,000 searches/month, 50,000 records, 5,000 AI recommendations/month, 1 GB index |
+| **[Elastic Enterprise Search (Elastic Cloud)](https://elastic.co)** | Cloud search and AI relevance platform built on Elasticsearch uniting hybrid BM25 + dense-vector retrieval, Workplace Search connectors, and real-time financial audit log search. | Starts at $99/month (Standard hosted tier) | 14-day free trial (up to 4 GB RAM per availability zone; 7 days on AWS Marketplace) |
+| **[Guru](https://getguru.com)** | AI enterprise search, intranet, and verified knowledge base platform connecting financial SOPs, accounting policies, and SaaS app records with instant browser-extension lookup. | Custom-quoted enterprise contracts (previously $15–$25/user/month) | No permanent free tier or self-serve free trial; discovery working session via sales |
+| **[Coveo](https://coveo.com)** | Enterprise AI relevance and federated search platform delivering personalized, permission-trimmed search and generative answering across complex financial, CRM, and ERP repositories. | Starts at ~$600–$1,320/month (base cloud; ~$30,000+/year for enterprise) | 14- to 30-day time-limited free trial / developer sandbox; no production free tier |
+| **[Sinequa](https://sinequa.com)** | Enterprise neural search and RAG platform built for global financial institutions, combining deep NLP entity extraction with connectors across 200+ repositories and mainframes. | Custom-quoted (based on indexed document volume & deployed apps) | No free tier or self-serve free trial; personalized demo/PoC via sales |
+| **[Lucidworks](https://lucidworks.com)** | Enterprise search and AI discovery platform built on Apache Solr delivering hybrid semantic-lexical search, signal-based ranking, and large-scale financial document indexing. | Custom-quoted (based on deployment type, data scale & query volume) | No free tier or self-serve free trial; personalized demo/PoC via sales |
+| **[Hebbia](https://hebbia.com)** | AI-native financial research and multi-document analysis platform (Matrix) engineered for investment banks, private equity, and audit teams to query thousands of SEC filings, contracts, and data rooms simultaneously. | Custom-quoted enterprise contracts (named Core User Licenses, annual commitments) | No free tier or self-serve free trial; demo/private PoC via sales |
+| **[Notion AI Search & Q&A](https://notion.so)** | Collaborative workspace search engine indexing internal financial playbooks, board memos, vendor contracts, and synced databases with natural-language Q&A. | $10/user/month (Plus, annual); $20/user/month (Business, includes full Notion AI) | Free forever: 5,000 blocks (solo) / 1,000 blocks (2+ members), 5 MB/file (512 MB total), 7-day history, 10 guests; limited AI trial responses |
 
 
 
