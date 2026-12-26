@@ -163,6 +163,23 @@ Contributions are welcome! Please open a Pull Request to add or update entries:
 
 ---
 
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Financial-Record-Search&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Financial-Record-Search&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Financial Record Search**! If you found this curated list helpful:
+
+- ⭐ **Star** this repository to show your support and help others discover it.
+- 🍴 **Fork** it to customize or contribute new financial search tools.
+- 📢 **Share** it with your FinTech, accounting, and AI engineering peers.
+- ☕ **Buy me a coffee / Sponsor** on [GitHub Sponsors](https://github.com/sponsors/ishandutta2007).
+
+---
+
 ## ⚠️ Disclaimer
 
 Pricing, free tier limits, valuations, and GitHub star counts are based on publicly available information as of December 2026 and are subject to change. Always verify exact terms on each vendor's official pricing page.
